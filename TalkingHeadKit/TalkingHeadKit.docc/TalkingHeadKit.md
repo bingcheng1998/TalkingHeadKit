@@ -1,13 +1,19 @@
 # ``TalkingHeadKit``
 
-<!--@START_MENU_TOKEN@-->Summary<!--@END_MENU_TOKEN@-->
+Reusable audio-to-talking-head runtime for iOS and macOS.
 
 ## Overview
 
-<!--@START_MENU_TOKEN@-->Text<!--@END_MENU_TOKEN@-->
+TalkingHeadKit separates the Ditto inference pipeline from application UI and lifecycle code.
+Use ``TalkingHeadAudioNormalizer`` to produce canonical PCM, ``TalkingHeadClipPlanner`` to plan
+motion generation, and a ``TalkingHeadModelAssetProviding`` implementation to supply versioned
+model URLs.
 
 ## Topics
 
-### <!--@START_MENU_TOKEN@-->Group<!--@END_MENU_TOKEN@-->
+### Inputs and planning
 
-- <!--@START_MENU_TOKEN@-->``Symbol``<!--@END_MENU_TOKEN@-->
+- ``TalkingHeadPCM``
+- ``TalkingHeadAudioNormalizer``
+- ``TalkingHeadClipPlanner``
+- ``TalkingHeadModelAssetProviding``
